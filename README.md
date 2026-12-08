@@ -1,6 +1,6 @@
 # Ovia Inc — agency-agents (fork of msitarzewski/agency-agents)
 
-We maintain this fork of [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents), a complete library of specialized AI agent personalities — an entire agency roster, organized by division, ready to install into agentic coding and work tools. Upstream credit: msitarzewski and the AgentLand contributors. Licence: MIT — see the `LICENSE` file in this repository, preserved as found.
+We maintain this fork of [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents), a complete library of specialized AI agent personalities, an entire agency roster, organized by division, ready to install into agentic coding and work tools. Upstream credit: msitarzewski and the AgentLand contributors. Licence: MIT, see the `LICENSE` file in this repository, preserved as found.
 
 **Our main site:** https://oviainc.github.io/ai-services/
 
@@ -8,20 +8,20 @@ We maintain this fork of [msitarzewski/agency-agents](https://github.com/msitarz
 
 ## What this is
 
-The Agency is a growing collection of carefully crafted agent definitions. Each agent file carries an identity and personality, a core mission and workflows, technical deliverables with examples, and success measures and a communication style — a specialist on paper, not a generic prompt template. The roster in this fork spans 18 divisions — academic, design, engineering, finance, game development, GIS, healthcare, marketing, paid media, product, project management, research, sales, security, spatial computing, specialized, support, and testing — and the upstream README below counts 230+ specialized agents across those divisions. Conversion and install scripts in `scripts/` render the same roster for a wide range of agentic tools, and `divisions.json` and `tools.json` act as the catalogues that keep the division set and the supported tool set consistent. The full roster, install options, use cases, and design philosophy are in the upstream README below.
+The Agency is a growing collection of carefully crafted agent definitions. Each agent file carries an identity and personality, a core mission and workflows, technical deliverables with examples, and success measures and a communication style, a specialist on paper, not a generic prompt template. The roster in this fork spans 18 divisions, academic, design, engineering, finance, game development, GIS, healthcare, marketing, paid media, product, project management, research, sales, security, spatial computing, specialized, support, and testing, and the upstream README below counts 230+ specialized agents across those divisions. Conversion and install scripts in `scripts/` render the same roster for a wide range of agentic tools, and `divisions.json` and `tools.json` act as the catalogues that keep the division set and the supported tool set consistent. The full roster, install options, use cases, and design philosophy are in the upstream README below.
 
 ## Story
 
 The upstream project began with a community discussion thread about agent specialization and grew, through months of iteration and contributions from around the world, into the roster held here: hundreds of agent personalities, each written, tested, and shared by a contributor who cared about a specialty. The project opened in October 2025, and we forked the project into the Oviainc collection in September 2026.
 
-The fork sits in our collection as part of the agent-harness and agent-services group we evaluate side by side — alongside harnesses for parallel coding agents, always-on coworkers, and long-running autonomous work. Where those projects supply the runtime, this project supplies the roster: the people-shaped layer that decides who does the work once a harness is running. What we evaluate here is the roster design — how an agent file packages identity, mission, workflow, and deliverables into context a tool can load; how the division structure keeps a large roster navigable; how the strategy runbooks assemble multi-agent teams for a single mission; and how one source roster is converted, without drift, for many different tools.
+The fork sits in our collection as part of the agent-harness and agent-services group we evaluate side by side, alongside harnesses for parallel coding agents, always-on coworkers, and long-running autonomous work. Where those projects supply the runtime, this project supplies the roster: the people-shaped layer that decides who does the work once a harness is running. What we evaluate here is the roster design, how an agent file packages identity, mission, workflow, and deliverables into context a tool can load; how the division structure keeps a large roster navigable; how the strategy runbooks assemble multi-agent teams for a single mission; and how one source roster is converted, without drift, for many different tools.
 
 Where the project fits our work:
 
-- **AI agents** — this is the core fit. Agent services are, in large part, a roster question: which specialists exist, what each one owns, and how deliverables are defined before work starts. This library is the most complete open answer to that question we hold, and a reference for how we structure agent-run work.
-- **Context engineering** — each agent file is a self-contained context package: personality, process, and deliverable standards in a single loadable document. Studying how hundreds of those packages stay consistent sharpens how we package context for agent work of our own.
-- **Business intelligence and data** — the finance, research, product, and data-adjacent engineering agents (data engineering, database optimization, email intelligence) show how specialist context changes data work, and the catalogue files (`divisions.json`, `tools.json`) are themselves a small lesson in keeping a large collection machine-readable.
-- **Virtual production** — the spatial computing and game development divisions, and the design division behind them, speak directly to production work: specialist roles for immersive and interactive projects, defined with the same deliverable discipline the rest of the roster uses.
+- **AI agents**, this is the core fit. Agent services are, in large part, a roster question: which specialists exist, what each one owns, and how deliverables are defined before work starts. This library is the most complete open answer to that question we hold, and a reference for how we structure agent-run work.
+- **Context engineering**, each agent file is a self-contained context package: personality, process, and deliverable standards in a single loadable document. Studying how hundreds of those packages stay consistent sharpens how we package context for agent work of our own.
+- **Business intelligence and data**, the finance, research, product, and data-adjacent engineering agents (data engineering, database optimization, email intelligence) show how specialist context changes data work, and the catalogue files (`divisions.json`, `tools.json`) are themselves a small lesson in keeping a large collection machine-readable.
+- **Virtual production**, the spatial computing and game development divisions, and the design division behind them, speak directly to production work: specialist roles for immersive and interactive projects, defined with the same deliverable discipline the rest of the roster uses.
 
 ## Modifications by Ovia Inc
 
@@ -29,27 +29,27 @@ Documentation only. Upstream code and content are unchanged from the fork point,
 
 ## Sync status
 
-This fork carries documentation commits of our own on top of the fork-point snapshot, and upstream has moved on since the fork point — a larger roster, additional tool integrations, and updated documentation. No sync has been applied on this pass: an upstream merge would rewrite the README and the roster together, and that decision deserves a deliberate review rather than an automatic merge. The upstream README below is the fork-point version, preserved as received.
+This fork carries documentation commits of our own on top of the fork-point snapshot, and upstream has moved on since the fork point, a larger roster, additional tool integrations, and updated documentation. No sync has been applied on this pass: an upstream merge would rewrite the README and the roster together, and that decision deserves a deliberate review rather than an automatic merge. The upstream README below is the fork-point version, preserved as received.
 
 ## Related repositories
 
-- [ai-services](https://github.com/Oviainc/ai-services) — our flagship site: AI agents, machine learning in production, and AI products for business
-- [OpenDots-Ovia-Inc](https://github.com/Oviainc/OpenDots-Ovia-Inc) — always-on AI coworkers across text, calls, and chat
-- [orca-ovia-inc](https://github.com/Oviainc/orca-ovia-inc) — a development environment for fleets of parallel coding agents
-- [agents-cli-ovia-inc-studio-labs](https://github.com/Oviainc/agents-cli-ovia-inc-studio-labs) — the CLI and skills for building, evaluating, and deploying agents, evaluated alongside this fork
-- [hermes-agent-ovia-inc](https://github.com/Oviainc/hermes-agent-ovia-inc) — a long-running agent harness evaluated alongside this fork
+- [ai-services](https://github.com/Oviainc/ai-services), our flagship site: AI agents, machine learning in production, and AI products for business
+- [OpenDots-Ovia-Inc](https://github.com/Oviainc/OpenDots-Ovia-Inc), always-on AI coworkers across text, calls, and chat
+- [orca-ovia-inc](https://github.com/Oviainc/orca-ovia-inc), a development environment for fleets of parallel coding agents
+- [agents-cli-ovia-inc-studio-labs](https://github.com/Oviainc/agents-cli-ovia-inc-studio-labs), the CLI and skills for building, evaluating, and deploying agents, evaluated alongside this fork
+- [hermes-agent-ovia-inc](https://github.com/Oviainc/hermes-agent-ovia-inc), a long-running agent harness evaluated alongside this fork
 
 ## Working with us
 
-Start from our site: https://oviainc.github.io/ai-services/ — the contact form there is the fastest way to reach us.
+Start from our site: https://oviainc.github.io/ai-services/, the contact form there is the fastest way to reach us.
 
 ## Licence
 
-MIT License — see the `LICENSE` file in this repository. The licence is preserved as found, and upstream copyright and credit remain with the upstream contributors.
+MIT License, see the `LICENSE` file in this repository. The licence is preserved as found, and upstream copyright and credit remain with the upstream contributors.
 
 ---
 
-Ovia Inc — Artificial Intelligence & Context Engineering. Based in Canada, working wherever the work is.
+Ovia Inc, Artificial Intelligence & Context Engineering. Based in Canada, working wherever the work is.
 
 ---
 # 🎭 The Agency: AI Specialists Ready to Transform Your Workflow
